@@ -6,12 +6,18 @@ version: 0.1.0+1
 environment:
   sdk: ^3.14.0
 
+# ! Package va Plugin
+# ! Package bu 100 % dart dasturlash tilida yozilgan
+# ! Plugin bu boshqa dasturlash tillarda yozilgan 
+
 dependencies:
   flutter:
     sdk: flutter
   flutter_svg: ^2.5.1
+  get_storage: ^2.1.1
   google_fonts: ^9.0.0
   material_ui: ^1.1.0
+  toastification: ^3.2.2
 
 dev_dependencies:
   flutter_test:
